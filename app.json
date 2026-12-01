@@ -1,0 +1,14 @@
+{
+  "id": "com.example.my-mini-app",
+  "name": "my-mini-app",
+  "version": "1.0.0",
+  "displayName": "My Mini App",
+  "description": "A starter mini app for Apps in Toss.",
+  "icon": "icon.png",
+  "appId": "my-mini-app",
+  "deploymentId": null,
+  "width": 600,
+  "height": 600,
+  "keywords": [],
+  "categories": ["lifestyle"]
+}

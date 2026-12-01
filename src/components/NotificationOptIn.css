@@ -1,0 +1,50 @@
+.notify-card {
+  margin-top: 18px;
+  padding: 17px;
+  text-align: left;
+  background: var(--brand-soft, #f4eee8);
+  border-radius: 17px;
+}
+
+.notify-title {
+  margin: 0;
+  color: var(--ink, #242d3a);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.notify-body {
+  margin: 5px 0 0;
+  color: var(--muted, #78808a);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.notify-button {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 13px;
+  padding: 11px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 750;
+  background: var(--brand, #e96f57);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.notify-button:disabled {
+  color: var(--muted, #78808a);
+  background: var(--line, #e2e5e9);
+  cursor: default;
+}
+
+.notify-secondary-button {
+  margin-top: 10px;
+  padding: 4px 0;
+  color: var(--muted, #78808a);
+  font-size: 12px;
+  font-weight: 700;
+  background: transparent;
+  cursor: pointer;
+}

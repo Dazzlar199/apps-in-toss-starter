@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "project": "my-mini-app",
+  "displayName": "My Mini App",
+  "englishName": "My Mini App",
+  "primaryColor": "#3182F6",
+  "subtitle": "",
+  "category": "",
+  "keywords": [],
+  "oneLineDescription": "A starter mini app for Apps in Toss.",
+  "detailedDescription": "",
+  "storage": {
+    "localStorageKeys": ["my-mini-app:completed"],
+    "originMigrationMarker": "my-mini-app:origin-migrated-v1"
+  },
+  "network": {
+    "usesExternalApi": false,
+    "corsOrigins": [
+      "https://my-mini-app.apps.tossmini.com",
+      "https://my-mini-app.private-apps.tossmini.com"
+    ]
+  },
+  "ads": {
+    "bannerId": "ait.v2.live.REPLACE_WITH_YOUR_BANNER_GROUP_ID",
+    "interstitialId": "ait.v2.live.REPLACE_WITH_YOUR_INTERSTITIAL_GROUP_ID"
+  },
+  "notifications": {
+    "status": "active",
+    "templateCode": "",
+    "schedule": "",
+    "consentRequired": true,
+    "message": ""
+  }
+}
